@@ -1,4 +1,4 @@
-#全体仕様  
+# 全体仕様  
 
 ### アーキテクチャ
 MVP(Model - View - Presenter)を想定  
