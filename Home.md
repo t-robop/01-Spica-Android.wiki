@@ -20,4 +20,6 @@ https://github.com/googlesamples/android-architecture
   - Contract Viewを操作するためのinterface集
   - Presenter Viewのオブジェクトに対してバインド(紐づけする)
 
+
+↓こういうのを各機能について設計していけばいいのでは
 ![命令追加のフロー](https://i.imgur.com/4coihav.jpg)
