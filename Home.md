@@ -15,10 +15,10 @@ https://github.com/googlesamples/android-architecture
 
 画面に関するパッケージの構成案
 - Package
-  - Activity FragmentやPresenterの生成  
-  - Fragment 画面構築
-  - Contract Viewを操作するためのinterface集
-  - Presenter Viewのオブジェクトに対してバインド(紐づけする)
+  - Activity (FragmentやPresenterの生成)  
+  - Fragment (画面構築)
+  - Contract (Viewを操作するためのinterface集)
+  - Presenter (Viewのオブジェクトに対してバインド(紐づけする))
 
 
 ↓こういうのを各機能について設計していけばいいのでは
