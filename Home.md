@@ -19,8 +19,8 @@ private ScriptContract.ScriptView mScriptView;
 ## Contractクラス
 Presenterから呼びたいViewメソッドと、Viewから呼びたいPresenterメソッドがあった場合はまずここでメソッドを定義してください。  
 
-```
-# 全体仕様  
+
+## 全体仕様  
 
 ### アーキテクチャ
 MVP(Model - View - Presenter)を想定  
@@ -45,4 +45,3 @@ https://github.com/googlesamples/android-architecture
 
 ↓こういうのを各機能について設計していけばいいのでは
 ![命令追加のフロー](https://i.imgur.com/4coihav.jpg)
-```
